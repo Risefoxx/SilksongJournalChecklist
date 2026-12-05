@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+output/
+user1.dat
