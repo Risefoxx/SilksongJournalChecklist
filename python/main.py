@@ -1,5 +1,5 @@
 import json
-from decrypt import decode_silksong_save
+from python.decrypt import decode_silksong_save
 
 OUTPUT_DIR = "./output/"
 

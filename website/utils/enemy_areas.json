@@ -1,0 +1,1134 @@
+{
+    "Skullwing": {
+        "areas": [
+            "The Abyss",
+            "Deep Docks",
+            "Weavenest Atla"
+        ]
+    },
+    "Shadow Creeper": {
+        "areas": [
+            "The Abyss"
+        ]
+    },
+    "Shadow Charger": {
+        "areas": [
+            "The Abyss"
+        ]
+    },
+    "Gloomsac": {
+        "areas": [
+            "The Abyss"
+        ]
+    },
+    "Gargant Gloom": {
+        "areas": [
+            "The Abyss"
+        ]
+    },
+    "Void Tendrils": {
+        "areas": [
+            "The Abyss"
+        ]
+    },
+    "Lost Lace": {
+        "areas": [
+            "The Abyss"
+        ]
+    },
+    "Furm": {
+        "areas": [
+            "Bellhart",
+            "Greymoor"
+        ]
+    },
+    "Winged Furm": {
+        "areas": [
+            "Bellhart"
+        ]
+    },
+    "Widow": {
+        "areas": [
+            "Bellhart"
+        ]
+    },
+    "Covetous Pilgrim": {
+        "areas": [
+            "Bilewater",
+            "Shellwood"
+        ]
+    },
+    "Snitchfly": {
+        "areas": [
+            "Bilewater",
+            "Bone Bottom",
+            "The Slab",
+            "Choral Chambers",
+            "High Halls"
+        ]
+    },
+    "Muckmaggot": {
+        "areas": [
+            "Bilewater",
+            "Putrified Ducts",
+            "Sinner's Road",
+            "Wisp Thicket"
+        ]
+    },
+    "Slubberlug": {
+        "areas": [
+            "Bilewater"
+        ]
+    },
+    "Bloatroach": {
+        "areas": [
+            "Bilewater"
+        ]
+    },
+    "Mothleaf Lagnia": {
+        "areas": [
+            "Bilewater"
+        ]
+    },
+    "Miremite": {
+        "areas": [
+            "Bilewater"
+        ]
+    },
+    "Swamp Squit": {
+        "areas": [
+            "Bilewater"
+        ]
+    },
+    "Stilkin": {
+        "areas": [
+            "Bilewater"
+        ]
+    },
+    "Stilkin Trapper": {
+        "areas": [
+            "Bilewater"
+        ]
+    },
+    "Wardenfly": {
+        "areas": [
+            "Bilewater",
+            "Deep Docks",
+            "Greymoor",
+            "The Slab"
+        ]
+    },
+    "Void Mass": {
+        "areas": [
+            "Bilewater",
+            "Blasted Steps",
+            "Deep Docks",
+            "Far Fields",
+            "Greymoor",
+            "Hunter's March",
+            "The Marrow",
+            "Shellwood",
+            "Sinner's Road",
+            "Underworks",
+            "Weavenest Atla",
+            "Choral Chambers",
+            "Cogwork Core",
+            "Grand Gate",
+            "High Halls",
+            "Whispering Vaults"
+        ]
+    },
+    "Pilgrim Groveller": {
+        "areas": [
+            "Blasted Steps",
+            "Far Fields",
+            "Greymoor",
+            "The Marrow",
+            "Shellwood"
+        ]
+    },
+    "Pilgrim Pouncer": {
+        "areas": [
+            "Blasted Steps",
+            "Far Fields",
+            "Greymoor",
+            "The Marrow",
+            "Shellwood"
+        ]
+    },
+    "Pilgrim Bellbearer": {
+        "areas": [
+            "Blasted Steps",
+            "Greymoor",
+            "Shellwood"
+        ]
+    },
+    "Winged Pilgrim Bellbearer": {
+        "areas": [
+            "Blasted Steps",
+            "Greymoor",
+            "Shellwood",
+            "Wormways"
+        ]
+    },
+    "Pilgrim Hiker": {
+        "areas": [
+            "Blasted Steps"
+        ]
+    },
+    "Pharlid": {
+        "areas": [
+            "Blasted Steps",
+            "Sands of Karak",
+            "Underworks",
+            "Verdania",
+            "Wisp Thicket",
+            "Whispering Vaults"
+        ]
+    },
+    "Sandcarver": {
+        "areas": [
+            "Blasted Steps",
+            "Sands of Karak"
+        ]
+    },
+    "Squirrm": {
+        "areas": [
+            "Blasted Steps"
+        ]
+    },
+    "Judge": {
+        "areas": [
+            "Blasted Steps"
+        ]
+    },
+    "Driznit": {
+        "areas": [
+            "Blasted Steps",
+            "Sands of Karak",
+            "Memorium"
+        ]
+    },
+    "Winged Pilgrim": {
+        "areas": [
+            "Blasted Steps",
+            "Far Fields",
+            "The Marrow",
+            "Shellwood",
+            "Wormways"
+        ]
+    },
+    "Elder Pilgrim": {
+        "areas": [
+            "Blasted Steps",
+            "The Marrow"
+        ]
+    },
+    "Driznarga": {
+        "areas": [
+            "Blasted Steps",
+            "Sands of Karak",
+            "Memorium"
+        ]
+    },
+    "Last Judge": {
+        "areas": [
+            "Blasted Steps"
+        ]
+    },
+    "Great Conchflies": {
+        "areas": [
+            "Blasted Steps"
+        ]
+    },
+    "Lost Garmond": {
+        "areas": [
+            "Blasted Steps"
+        ]
+    },
+    "Aknid": {
+        "areas": [
+            "Bone Bottom",
+            "Wormways"
+        ]
+    },
+    "Caranid": {
+        "areas": [
+            "Bone Bottom",
+            "Deep Docks",
+            "Far Fields",
+            "The Marrow",
+            "Memorium"
+        ]
+    },
+    "Skull Tyrant": {
+        "areas": [
+            "Bone Bottom",
+            "The Marrow"
+        ]
+    },
+    "Lace": {
+        "areas": [
+            "The Cradle",
+            "Deep Docks"
+        ]
+    },
+    "Grand Mother Silk": {
+        "areas": [
+            "The Cradle"
+        ]
+    },
+    "Skull Scuttler": {
+        "areas": [
+            "Deep Docks",
+            "The Marrow",
+            "Memorium"
+        ]
+    },
+    "Skull Brute": {
+        "areas": [
+            "Deep Docks",
+            "The Marrow",
+            "Memorium"
+        ]
+    },
+    "Beastfly": {
+        "areas": [
+            "Deep Docks",
+            "Far Fields",
+            "The Marrow",
+            "Memorium"
+        ]
+    },
+    "Vicious Caranid": {
+        "areas": [
+            "Deep Docks",
+            "Far Fields",
+            "Memorium"
+        ]
+    },
+    "Hardbone Hopper": {
+        "areas": [
+            "Deep Docks",
+            "Far Fields"
+        ]
+    },
+    "Pilgrim Hulk": {
+        "areas": [
+            "Deep Docks",
+            "Far Fields",
+            "Shellwood"
+        ]
+    },
+    "Lavalug": {
+        "areas": [
+            "Deep Docks"
+        ]
+    },
+    "Lavalarga": {
+        "areas": [
+            "Deep Docks"
+        ]
+    },
+    "Smelt Shoveller": {
+        "areas": [
+            "Deep Docks",
+            "The Marrow"
+        ]
+    },
+    "Flintstone Flyer": {
+        "areas": [
+            "Deep Docks",
+            "The Marrow"
+        ]
+    },
+    "Flintflame Flyer": {
+        "areas": [
+            "Deep Docks"
+        ]
+    },
+    "Smokerock Sifter": {
+        "areas": [
+            "Deep Docks"
+        ]
+    },
+    "Deep Diver": {
+        "areas": [
+            "Deep Docks"
+        ]
+    },
+    "Fertid": {
+        "areas": [
+            "Deep Docks",
+            "Far Fields"
+        ]
+    },
+    "Flapping Fertid": {
+        "areas": [
+            "Deep Docks",
+            "Far Fields"
+        ]
+    },
+    "Skarrlid": {
+        "areas": [
+            "Deep Docks",
+            "Hunter's March"
+        ]
+    },
+    "Skarrwing": {
+        "areas": [
+            "Deep Docks",
+            "Hunter's March"
+        ]
+    },
+    "Skarr Scout": {
+        "areas": [
+            "Deep Docks",
+            "Far Fields",
+            "Hunter's March"
+        ]
+    },
+    "Skarr Stalker": {
+        "areas": [
+            "Deep Docks",
+            "Far Fields",
+            "Hunter's March"
+        ]
+    },
+    "Spear Skarr": {
+        "areas": [
+            "Deep Docks",
+            "Far Fields",
+            "Hunter's March"
+        ]
+    },
+    "Shardillard": {
+        "areas": [
+            "Deep Docks",
+            "Far Fields",
+            "Greymoor",
+            "The Marrow",
+            "Sands of Karak"
+        ]
+    },
+    "Forebrothers Signis &amp; Gron": {
+        "areas": [
+            "Deep Docks"
+        ]
+    },
+    "Tarmite": {
+        "areas": [
+            "Far Fields"
+        ]
+    },
+    "Hoker": {
+        "areas": [
+            "Far Fields"
+        ]
+    },
+    "Rhinogrund": {
+        "areas": [
+            "Far Fields",
+            "Memorium"
+        ]
+    },
+    "Pilgrim Hornfly": {
+        "areas": [
+            "Far Fields",
+            "Shellwood",
+            "Wormways"
+        ]
+    },
+    "Brushflit": {
+        "areas": [
+            "Far Fields"
+        ]
+    },
+    "Hardbone Elder": {
+        "areas": [
+            "Far Fields"
+        ]
+    },
+    "Skarrgard": {
+        "areas": [
+            "Far Fields",
+            "Hunter's March"
+        ]
+    },
+    "Last Claw": {
+        "areas": [
+            "Far Fields"
+        ]
+    },
+    "Savage Beastfly": {
+        "areas": [
+            "Far Fields"
+        ]
+    },
+    "Fourth Chorus": {
+        "areas": [
+            "Far Fields"
+        ]
+    },
+    "Gurr the Outcast": {
+        "areas": [
+            "Far Fields"
+        ]
+    },
+    "Skarrsinger Karmelita": {
+        "areas": [
+            "Far Fields"
+        ]
+    },
+    "Pilgrim Guide": {
+        "areas": [
+            "Greymoor",
+            "The Marrow",
+            "Shellwood"
+        ]
+    },
+    "Mite": {
+        "areas": [
+            "Greymoor",
+            "Sinner's Road"
+        ]
+    },
+    "Fluttermite": {
+        "areas": [
+            "Greymoor"
+        ]
+    },
+    "Mitemother": {
+        "areas": [
+            "Greymoor"
+        ]
+    },
+    "Dreg Catcher": {
+        "areas": [
+            "Greymoor"
+        ]
+    },
+    "Silk Snipper": {
+        "areas": [
+            "Greymoor"
+        ]
+    },
+    "Thread Raker": {
+        "areas": [
+            "Greymoor"
+        ]
+    },
+    "Craw": {
+        "areas": [
+            "Greymoor"
+        ]
+    },
+    "Tallcraw": {
+        "areas": [
+            "Greymoor"
+        ]
+    },
+    "Squatcraw": {
+        "areas": [
+            "Greymoor"
+        ]
+    },
+    "Roachcatcher": {
+        "areas": [
+            "Greymoor",
+            "Sinner's Road"
+        ]
+    },
+    "Moorwing": {
+        "areas": [
+            "Greymoor"
+        ]
+    },
+    "Shakra": {
+        "areas": [
+            "Greymoor"
+        ]
+    },
+    "Kilik": {
+        "areas": [
+            "The Marrow",
+            "Memorium"
+        ]
+    },
+    "Flintbeetle": {
+        "areas": [
+            "The Marrow"
+        ]
+    },
+    "Bell Beast": {
+        "areas": [
+            "The Marrow"
+        ]
+    },
+    "Wraith": {
+        "areas": [
+            "The Mist"
+        ]
+    },
+    "Mossgrub": {
+        "areas": [
+            "Moss Grotto",
+            "Weavenest Atla",
+            "Memorium"
+        ]
+    },
+    "Mossmir": {
+        "areas": [
+            "Moss Grotto",
+            "Weavenest Atla",
+            "Memorium"
+        ]
+    },
+    "Mawling": {
+        "areas": [
+            "Moss Grotto",
+            "Weavenest Atla",
+            "Memorium"
+        ]
+    },
+    "Marrowmaw": {
+        "areas": [
+            "Moss Grotto",
+            "Weavenest Atla",
+            "Memorium"
+        ]
+    },
+    "Moss Mother": {
+        "areas": [
+            "Moss Grotto",
+            "Weavenest Atla"
+        ]
+    },
+    "Driftlin": {
+        "areas": [
+            "Mount Fay"
+        ]
+    },
+    "Mnemonid": {
+        "areas": [
+            "Mount Fay"
+        ]
+    },
+    "Servitor Boran": {
+        "areas": [
+            "Mount Fay"
+        ]
+    },
+    "Pinstress": {
+        "areas": [
+            "Mount Fay"
+        ]
+    },
+    "Spit Squit": {
+        "areas": [
+            "Putrified Ducts"
+        ]
+    },
+    "Barnak": {
+        "areas": [
+            "Putrified Ducts"
+        ]
+    },
+    "Ductsucker": {
+        "areas": [
+            "Putrified Ducts"
+        ]
+    },
+    "Wingmould": {
+        "areas": [
+            "Red Memory"
+        ]
+    },
+    "Coral Furm": {
+        "areas": [
+            "Sands of Karak"
+        ]
+    },
+    "Pokenabbin": {
+        "areas": [
+            "Sands of Karak"
+        ]
+    },
+    "Conchfly": {
+        "areas": [
+            "Sands of Karak"
+        ]
+    },
+    "Raging Conchfly": {
+        "areas": [
+            "Sands of Karak"
+        ]
+    },
+    "Watcher at the Edge": {
+        "areas": [
+            "Sands of Karak"
+        ]
+    },
+    "Pond Skipper": {
+        "areas": [
+            "Shellwood",
+            "Memorium"
+        ]
+    },
+    "Pondcatcher": {
+        "areas": [
+            "Shellwood"
+        ]
+    },
+    "Shellwood Gnat": {
+        "areas": [
+            "Shellwood",
+            "Memorium"
+        ]
+    },
+    "Wood Wasp": {
+        "areas": [
+            "Shellwood"
+        ]
+    },
+    "Splinter": {
+        "areas": [
+            "Shellwood"
+        ]
+    },
+    "Splinterhorn": {
+        "areas": [
+            "Shellwood"
+        ]
+    },
+    "Splinterbark": {
+        "areas": [
+            "Shellwood"
+        ]
+    },
+    "Phacia": {
+        "areas": [
+            "Shellwood",
+            "Grand Gate",
+            "Memorium"
+        ]
+    },
+    "Pollenica": {
+        "areas": [
+            "Shellwood",
+            "Grand Gate",
+            "Memorium"
+        ]
+    },
+    "Gahlia": {
+        "areas": [
+            "Shellwood",
+            "Memorium"
+        ]
+    },
+    "Sister Splinter": {
+        "areas": [
+            "Shellwood"
+        ]
+    },
+    "Muckroach": {
+        "areas": [
+            "Sinner's Road"
+        ]
+    },
+    "Roachfeeder": {
+        "areas": [
+            "Sinner's Road"
+        ]
+    },
+    "Roachkeeper": {
+        "areas": [
+            "Sinner's Road"
+        ]
+    },
+    "Roachserver": {
+        "areas": [
+            "Sinner's Road"
+        ]
+    },
+    "Disgraced Chef Lugoli": {
+        "areas": [
+            "Sinner's Road"
+        ]
+    },
+    "Drapefly": {
+        "areas": [
+            "The Slab",
+            "Underworks",
+            "Choral Chambers",
+            "Grand Gate",
+            "High Halls",
+            "Memorium",
+            "Whispering Vaults",
+            "Whiteward"
+        ]
+    },
+    "Drapemite": {
+        "areas": [
+            "The Slab",
+            "Underworks",
+            "Choral Chambers",
+            "Cogwork Core",
+            "Grand Gate",
+            "High Halls",
+            "Whispering Vaults"
+        ]
+    },
+    "Choristor": {
+        "areas": [
+            "The Slab",
+            "Choral Chambers",
+            "Whispering Vaults"
+        ]
+    },
+    "Reed": {
+        "areas": [
+            "The Slab",
+            "Choral Chambers",
+            "Whispering Vaults"
+        ]
+    },
+    "Penitent": {
+        "areas": [
+            "The Slab"
+        ]
+    },
+    "Puny Penitent": {
+        "areas": [
+            "The Slab"
+        ]
+    },
+    "Scabfly": {
+        "areas": [
+            "The Slab"
+        ]
+    },
+    "Guardfly": {
+        "areas": [
+            "The Slab"
+        ]
+    },
+    "Freshfly": {
+        "areas": [
+            "The Slab"
+        ]
+    },
+    "First Sinner": {
+        "areas": [
+            "The Slab"
+        ]
+    },
+    "Broodmother": {
+        "areas": [
+            "The Slab"
+        ]
+    },
+    "Underworker": {
+        "areas": [
+            "Underworks",
+            "Cogwork Core"
+        ]
+    },
+    "Underscrub": {
+        "areas": [
+            "Underworks"
+        ]
+    },
+    "Undersweep": {
+        "areas": [
+            "Underworks"
+        ]
+    },
+    "Underpoke": {
+        "areas": [
+            "Underworks",
+            "Cogwork Core"
+        ]
+    },
+    "Underloft": {
+        "areas": [
+            "Underworks",
+            "Cogwork Core"
+        ]
+    },
+    "Undercrank": {
+        "areas": [
+            "Underworks",
+            "Cogwork Core"
+        ]
+    },
+    "Pharlid Diver": {
+        "areas": [
+            "Underworks",
+            "Verdania",
+            "Weavenest Atla",
+            "Wisp Thicket",
+            "Whispering Vaults"
+        ]
+    },
+    "Servitor Ignim": {
+        "areas": [
+            "Weavenest Atla"
+        ]
+    },
+    "Wisp": {
+        "areas": [
+            "Wisp Thicket"
+        ]
+    },
+    "Burning Bug": {
+        "areas": [
+            "Wisp Thicket"
+        ]
+    },
+    "Father of the Flame": {
+        "areas": [
+            "Wisp Thicket"
+        ]
+    },
+    "Gromling": {
+        "areas": [
+            "Wormways"
+        ]
+    },
+    "Grom": {
+        "areas": [
+            "Wormways"
+        ]
+    },
+    "Overgrown Pilgrim": {
+        "areas": [
+            "Wormways"
+        ]
+    },
+    "Cragglite": {
+        "areas": [
+            "Wormways"
+        ]
+    },
+    "Craggler": {
+        "areas": [
+            "Wormways"
+        ]
+    },
+    "Winged Lifeseed": {
+        "areas": [
+            "Wormways"
+        ]
+    },
+    "Plasmid": {
+        "areas": [
+            "Wormways"
+        ]
+    },
+    "Plasmidas": {
+        "areas": [
+            "Wormways"
+        ]
+    },
+    "Plasmified Zango": {
+        "areas": [
+            "Wormways"
+        ]
+    },
+    "Envoy": {
+        "areas": [
+            "Choral Chambers"
+        ]
+    },
+    "Choir Pouncer": {
+        "areas": [
+            "Choral Chambers",
+            "Whispering Vaults"
+        ]
+    },
+    "Choir Hornhead": {
+        "areas": [
+            "Choral Chambers",
+            "Whispering Vaults"
+        ]
+    },
+    "Choir Bellbearer": {
+        "areas": [
+            "Choral Chambers",
+            "Whispering Vaults"
+        ]
+    },
+    "Choir Flyer": {
+        "areas": [
+            "Choral Chambers",
+            "Whispering Vaults"
+        ]
+    },
+    "Choir Elder": {
+        "areas": [
+            "Choral Chambers",
+            "Whispering Vaults"
+        ]
+    },
+    "Grand Reed": {
+        "areas": [
+            "Choral Chambers"
+        ]
+    },
+    "Clawmaiden": {
+        "areas": [
+            "Choral Chambers",
+            "High Halls"
+        ]
+    },
+    "Cogworker": {
+        "areas": [
+            "Choral Chambers",
+            "Cogwork Core"
+        ]
+    },
+    "Cogwork Crawler": {
+        "areas": [
+            "Cogwork Core"
+        ]
+    },
+    "Cogwork Spine": {
+        "areas": [
+            "Cogwork Core"
+        ]
+    },
+    "Cogwork Choirbug": {
+        "areas": [
+            "Cogwork Core"
+        ]
+    },
+    "Cogwork Cleanser": {
+        "areas": [
+            "Cogwork Core"
+        ]
+    },
+    "Cogwork Defender": {
+        "areas": [
+            "Cogwork Core"
+        ]
+    },
+    "Cogwork Clapper": {
+        "areas": [
+            "Cogwork Core"
+        ]
+    },
+    "Cogwork Dancers": {
+        "areas": [
+            "Cogwork Core"
+        ]
+    },
+    "Shrine Guardian Seth": {
+        "areas": [
+            "Grand Gate"
+        ]
+    },
+    "Nyleth": {
+        "areas": [
+            "Grand Gate"
+        ]
+    },
+    "Giant Drapemite": {
+        "areas": [
+            "High Halls",
+            "Whispering Vaults",
+            "Whiteward"
+        ]
+    },
+    "Minister": {
+        "areas": [
+            "High Halls"
+        ]
+    },
+    "Maestro": {
+        "areas": [
+            "High Halls"
+        ]
+    },
+    "Second Sentinel": {
+        "areas": [
+            "High Halls"
+        ]
+    },
+    "Massive Mossgrub": {
+        "areas": [
+            "Memorium"
+        ]
+    },
+    "Crustcrag": {
+        "areas": [
+            "Memorium"
+        ]
+    },
+    "Drapelord": {
+        "areas": [
+            "Memorium",
+            "Whispering Vaults"
+        ]
+    },
+    "Memoria": {
+        "areas": [
+            "Memorium"
+        ]
+    },
+    "Huge Flea": {
+        "areas": [
+            "Memorium"
+        ]
+    },
+    "Vaultborn": {
+        "areas": [
+            "Whispering Vaults"
+        ]
+    },
+    "Lampbearer": {
+        "areas": [
+            "Whispering Vaults"
+        ]
+    },
+    "Scrollreader": {
+        "areas": [
+            "Whispering Vaults"
+        ]
+    },
+    "Vaultkeeper": {
+        "areas": [
+            "Whispering Vaults"
+        ]
+    },
+    "Garmond &amp; Zaza": {
+        "areas": [
+            "Whispering Vaults"
+        ]
+    },
+    "Dreg Husk": {
+        "areas": [
+            "Whiteward"
+        ]
+    },
+    "Dregwheel": {
+        "areas": [
+            "Whiteward"
+        ]
+    },
+    "Surgeon": {
+        "areas": [
+            "Whiteward"
+        ]
+    },
+    "Mortician": {
+        "areas": [
+            "Whiteward"
+        ]
+    },
+    "The Unravelled": {
+        "areas": [
+            "Whiteward"
+        ]
+    }
+}
